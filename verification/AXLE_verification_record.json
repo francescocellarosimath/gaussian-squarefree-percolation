@@ -1,0 +1,76 @@
+{
+  "record_kind": "Saved summary of the successful AXLE web verification observed on 2026-12-08; no new check was run when packaging this snapshot",
+  "service_url": "https://axle.axiommath.ai/verify_proof",
+  "source_file": "GaussianPercolationAll_clean.lean",
+  "source_sha256": "50ec961d52f7bb20f794f314916440ce9e61105b3972bb46140c17ce26b93a92",
+  "source_bytes": 862600,
+  "formal_statement_file": "Challenge.lean",
+  "formal_statement_sha256": "8865b0b7dbbf8f519bca85d1a95c9f0607b1e3a47b57e5b1cb6d36becabb67ba",
+  "returned_source_sha256": "50ec961d52f7bb20f794f314916440ce9e61105b3972bb46140c17ce26b93a92",
+  "returned_source_matches_submitted_file": true,
+  "checked_theorems": [
+    "GaussianPercolation.exists_infinite_component",
+    "GaussianPercolation.exists_unbounded_reachable"
+  ],
+  "input_options": {
+    "environment": "lean-4.37.0-rc1",
+    "ignore_imports": false,
+    "permitted_sorries": [],
+    "mathlib_options": false,
+    "run_env_linters": false,
+    "global_options": {},
+    "use_def_eq": true,
+    "verify_negation": false,
+    "allow_statement_axioms": false,
+    "allow_bv_decide": false,
+    "timeout_seconds": 900
+  },
+  "response": {
+    "okay": true,
+    "failed_declarations": [],
+    "lean_messages": {
+      "errors": [],
+      "warnings": [],
+      "infos": [
+        "-:17769:0-17769:5: info: \"4.37.0-rc1\"\n",
+        "-:17770:0-17770:6: info: 'GaussianPercolation.exists_tube_incidence_bound' depends on axioms: [propext, choice, Quot.sound]\n",
+        "-:17771:0-17771:6: info: 'GaussianPercolation.exists_infinite_component' depends on axioms: [propext, choice, Quot.sound]\n",
+        "-:17772:0-17772:6: info: 'GaussianPercolation.exists_unbounded_reachable' depends on axioms: [propext, choice, Quot.sound]\n"
+      ]
+    },
+    "tool_messages": {
+      "errors": [],
+      "infos": [],
+      "warnings": []
+    },
+    "negation": null,
+    "timings": {
+      "candidate_ms": 104011,
+      "declarations_ms": 2341,
+      "formal_statement_ms": 8384,
+      "total_ms": 115100
+    },
+    "info": {
+      "request_id": "dda14161-1a44-4ee6-a4db-d4467abd36b4",
+      "environment": "lean-4.37.0-rc1",
+      "total_request_time_ms": 115734,
+      "queue_time_ms": 0,
+      "execution_time_ms": 115734,
+      "cached_response": false,
+      "_executor_commit_sha": "2b46c58b63817521af3df0053230341cdb549958",
+      "_executor_docker_image_id": "sha256:31c1fe26e15c5ae670bbce162ae3d54cbe198fcfdca53626b8944ff5fbcae8e4",
+      "_executor_artifact_sha256": "7dc01fe59ca4bd16f427fda44edc14fdd5637ab2d1a0793398a6bbe65551a185",
+      "environment_wait_time_us": 79470,
+      "environment_total_time_us": 115573109,
+      "environment_pool_size": 64,
+      "_predicted_warmness": "warm",
+      "_actual_env_warm_state": "warm"
+    }
+  },
+  "scope_note": "The response content field is omitted; the exact checked source is included separately and identified by SHA-256. This is not a signed certificate, not a public request lookup URL, and not a claim of Comparator or independent multi-kernel verification.",
+  "local_build_status": {
+    "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "mathlib_commit": null,
+    "reason": "The public AXLE stock-environment metadata does not expose a Mathlib revision; no separately tested local Lake configuration is supplied."
+  }
+}

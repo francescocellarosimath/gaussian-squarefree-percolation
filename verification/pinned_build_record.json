@@ -1,0 +1,55 @@
+{
+  "recorded_date": "2026-12-09",
+  "description": "Independent pinned local build and whole-module axiom audit",
+  "source": "GaussianPercolationAll_clean.lean",
+  "source_sha256": "50ec961d52f7bb20f794f314916440ce9e61105b3972bb46140c17ce26b93a92",
+  "source_preserved_from_axle_check": true,
+  "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "lean_commit": "0b77e12952ad39077d80d8bd6b66d601f225c321",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "mathlib_release_tag": "v4.37.0-rc1",
+  "dependency_lockfile": "lake-manifest.json",
+  "environment": {
+    "platform": "Linux x86_64",
+    "LEAN_NUM_THREADS": "1"
+  },
+  "build": {
+    "command": [
+      "lake",
+      "build",
+      "--wfail",
+      "GaussianPercolationAll_clean"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 23.387,
+    "log_file": "verification/pinned_build.log",
+    "errors": 0,
+    "warnings": 0
+  },
+  "axiom_audit": {
+    "tool_repository": "https://github.com/leanprover-community/axiom-audit",
+    "tool_revision": "46024e005996495c65ef609368e11ab39c4222e3",
+    "tool_tag": "v0.1.2",
+    "command": "lake env /path/to/axiom-audit --root GaussianPercolationAll_clean --allow propext,Classical.choice,Quot.sound --json",
+    "exit_code": 0,
+    "result": {
+      "allowed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "audited": 1758,
+      "axiomsUsed": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true,
+      "root": "GaussianPercolationAll_clean",
+      "violations": []
+    },
+    "output_file": "verification/pinned_axiom_audit.json"
+  },
+  "axle_environment_note": "This independently tested Mathlib pin is not asserted to be AXLE's exact unreported revision. The original AXLE records are preserved separately.",
+  "github_actions_note": "The workflow is configured. This local record does not assert that any GitHub Actions run has completed."
+}

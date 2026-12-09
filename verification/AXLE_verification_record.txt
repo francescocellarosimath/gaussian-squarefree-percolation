@@ -1,0 +1,54 @@
+AXLE VERIFICATION RECORD
+
+This summarizes the observed successful AXLE run of 8 December 2026.
+Packaging the publication snapshot did not rerun or change that proof.
+
+Service: https://axle.axiommath.ai/verify_proof
+Request ID: dda14161-1a44-4ee6-a4db-d4467abd36b4
+Environment: lean-4.37.0-rc1 with Mathlib
+Verdict: okay = true
+Lean errors: 0
+Lean warnings: 0
+Verification tool errors/warnings: 0
+Failed declarations: none
+Execution time: 115.734 seconds
+Cached response: no
+
+THEOREM
+There exists a natural number D >= 1 such that the connected component
+containing 1 in the Euclidean distance-at-most-D graph on nonzero
+squarefree Gaussian integers is infinite. The equivalent unbounded-
+reachability formulation was also checked.
+
+TARGET DECLARATIONS
+GaussianPercolation.exists_infinite_component
+GaussianPercolation.exists_unbounded_reachable
+
+SOURCE IDENTITY
+File: GaussianPercolationAll_clean.lean
+Bytes: 862600
+Lines: 17772
+SHA-256: 50ec961d52f7bb20f794f314916440ce9e61105b3972bb46140c17ce26b93a92
+AXLE's displayed returned source matched the submitted source exactly;
+its SHA-256 was checked against this value during the observed run.
+Challenge.lean SHA-256: 8865b0b7dbbf8f519bca85d1a95c9f0607b1e3a47b57e5b1cb6d36becabb67ba
+
+AXIOMS
+The source audits Proposition 8 and both main results. All three report:
+[propext, choice, Quot.sound]
+Here choice is standard Classical.choice (Classical is open in the file).
+No sorryAx or additional axioms appear in these dependency reports.
+No permitted sorries or additional axiom allowances were enabled in AXLE.
+
+REPRODUCTION
+See README.md for the exact AXLE form settings. The JSON record contains
+all submitted options and the observed result metadata. The four Lean
+information messages are the version and three axiom dependency audits.
+
+SCOPE
+This is a saved record of AXLE's proof/statement and axiom checks, not a
+digitally signed certificate or a Comparator verification. The request ID
+identifies the observed run; it is not a public result URL. AXLE trusts the
+Lean environment. Its public stock-environment metadata does not expose
+an exact Mathlib revision, so this snapshot supplies cloud reproduction
+instructions rather than an untested local dependency lock.

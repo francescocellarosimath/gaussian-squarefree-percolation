@@ -1,0 +1,6 @@
+ℹ [18291/18293] Replayed GaussianPercolationAll_clean
+info: GaussianPercolationAll_clean.lean:17769:0: "4.37.0-rc1"
+info: GaussianPercolationAll_clean.lean:17770:0: 'GaussianPercolation.exists_tube_incidence_bound' depends on axioms: [propext, choice, Quot.sound]
+info: GaussianPercolationAll_clean.lean:17771:0: 'GaussianPercolation.exists_infinite_component' depends on axioms: [propext, choice, Quot.sound]
+info: GaussianPercolationAll_clean.lean:17772:0: 'GaussianPercolation.exists_unbounded_reachable' depends on axioms: [propext, choice, Quot.sound]
+Build completed successfully (18293 jobs).

@@ -1,0 +1,19 @@
+{
+  ".gitattributes": "82ccf1d39d665586d8c392d6764d2bb5a60f0fd181d97abe9f82458fabffc7dc",
+  ".github/workflows/lean.yml": "498e17e611ebe1c6a0598c9df0de718507ed50d93cae8bea593096ff1fee7251",
+  ".gitignore": "7372d57df9bbdcd7a357eb45270b697d23702166b615459d8c1ce7ded196cbce",
+  "Challenge.lean": "8865b0b7dbbf8f519bca85d1a95c9f0607b1e3a47b57e5b1cb6d36becabb67ba",
+  "GaussianPercolationAll_clean.lean": "50ec961d52f7bb20f794f314916440ce9e61105b3972bb46140c17ce26b93a92",
+  "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "README.md": "c5107dae81852c15b40b5879b2ff75aa582a294698436b18d8635022945de0a7",
+  "UPLOAD_INSTRUCTIONS.md": "2eeb04de467d7f55e7dd4b8432dc238201dcb997d55ac207bef44a3ac9aa46e8",
+  "docs/PUBLICATION_REVIEW.md": "3f74631cdaf1d29cfb7feb3c9aa8e70a7bdd2ef54598afdd558e383cfb3792d2",
+  "lake-manifest.json": "39f76d495ce9d7043485300f4ebb5c467aad377a96705cd0d27edb506cff726f",
+  "lakefile.toml": "660228df0aa0daa83b80d8f4c5bf371c1a6a11d2e946ce33bfd87bccd48ede19",
+  "lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+  "verification/AXLE_verification_record.json": "28299993001f4578de1bc968cd6291d21f0ddf6740f8404fc3e98a8d13a90f5e",
+  "verification/AXLE_verification_record.txt": "feb2081e664fa7c7749dbdb0d0cd3d824b9c8a704ec4a43e09fa2d2896cb2e31",
+  "verification/pinned_axiom_audit.json": "f49b6380e1f7490c84d042365beecafe2938529a57d943b2b479168f5abe94dd",
+  "verification/pinned_build.log": "d3905bd74b4c169b58f01ac32e15a0b82a6f1b9ff34babc205500b55828a597f",
+  "verification/pinned_build_record.json": "68fd49acfc4e1b26f7cb9c53a6c56f51adff1740dabefa6bfaf09dd249fd5c5d"
+}
